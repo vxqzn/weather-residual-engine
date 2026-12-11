@@ -810,6 +810,16 @@
             "holdout_model_mae": 0.7785151405030559,
             "is_promoted": false,
             "promotion_reason": "candidate model not promoted, underperforms current champion by 0.0086 degC (margin=0.0000 degC)"
+        },
+        {
+            "model_id": "model_20261211172040",
+            "created_at": "2026-12-11T17:20:40.454164+00:00",
+            "git_commit": "f05c218",
+            "train_mae": 0.5736817101172463,
+            "holdout_baseline_mae": 0.8530031969977749,
+            "holdout_model_mae": 0.7698301441333167,
+            "is_promoted": false,
+            "promotion_reason": "candidate model not promoted, underperforms current champion by 0.0053 degC (margin=0.0000 degC)"
         }
     ]
 }
